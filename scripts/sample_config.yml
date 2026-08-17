@@ -1,0 +1,6 @@
+# ネットワーク設定ジェネレーター用のテスト設定ファイル
+device_name: "router-kagawa-05"
+target_ips:
+  - "192.168.1.1"
+  - "192.168.1.2"
+os_type: "cisco"
